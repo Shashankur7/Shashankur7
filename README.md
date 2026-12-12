@@ -33,30 +33,38 @@ I'm an Information Technology graduate focused on Java development and building 
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-## Selected Projects....
+## Selected Projects
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>PageBrief — AI Webpage Summarizer</h3>
+      <p>A full-stack Java application that extracts readable text from public article URLs and generates concise summaries using the Gemini API.</p>
+      <p><sub>Java · Spring Boot · Jsoup · Gemini API · Docker · Render</sub></p>
+      <a href="https://pagebrief-d8zv.onrender.com/">Live demo</a> · <a href="https://github.com/Shashankur7/pagebrief-ai-summarizer">View repository →</a>
+    </td>
     <td width="50%" valign="top">
       <h3>ProcureFlow</h3>
       <p>A procurement and inventory workflow application with role-based access, purchase request approvals, purchase orders, and warehouse operations.</p>
       <p><sub>Java · Spring Boot · React · PostgreSQL · JWT · Docker</sub></p>
       <a href="https://github.com/Shashankur7/procureflow">View repository →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Employee Leave Management</h3>
       <p>A Spring Boot backend for employee records and leave requests, with validation, request status management, and role-based API access.</p>
       <p><sub>Java · Spring Boot · JPA · MySQL · Spring Security</sub></p>
       <a href="https://github.com/Shashankur7/employee-leave-management">View repository →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Safe Rail AI</h3>
       <p>A computer-vision prototype that analyses railway track footage for possible obstacles and supports incident logging and alerts.</p>
       <p><sub>Python · Flask · OpenCV · YOLOv8</sub></p>
       <a href="https://github.com/Shashankur7/safe-rail-ai-system">View repository →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Core Java Practice</h3>
       <p>A collection of Java exercises covering language fundamentals, object-oriented programming, collections, arrays, recursion, and problem solving.</p>
